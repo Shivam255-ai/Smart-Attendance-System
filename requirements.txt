@@ -1,0 +1,10 @@
+flask>=2.3.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+pandas>=2.0.0
+openpyxl>=3.1.0
+Pillow>=10.0.0
+
+# Face recognition stack (requires CMake + dlib)
+# If installation fails, the app will run in demo mode automatically
+face-recognition>=1.3.0
